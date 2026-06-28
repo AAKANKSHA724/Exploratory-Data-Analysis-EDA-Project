@@ -1,60 +1,10 @@
-# 📊 Exploratory Data Analysis (EDA)
+Exploratory-Data-Analysis-EDA-Project
+Analyze a dataset to uncover patterns and trends.
 
-## 📌 Overview
+Title Exploratory Data Analysis of Customer Shopping Data
 
-This project performs Exploratory Data Analysis (EDA) on a dataset to understand its structure, discover patterns, identify relationships between variables, and extract meaningful insights using Python.
+Objective The objective of this project was to explore customer shopping behavior, identify trends, and discover relationships among different variables.
 
----
+Tools Used Python Pandas Matplotlib Seaborn
 
-## 🚀 Features
-
-* Analyze the dataset using statistical summaries
-* Visualize data with charts and graphs
-* Identify correlations between features
-* Discover trends and patterns
-* Present key insights in a structured report
-
----
-
-## 🛠️ Technologies Used
-
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Jupyter Notebook
-
----
-
-## 📈 Analysis Performed
-
-* Data Overview
-* Summary Statistics
-* Missing Value Check
-* Correlation Analysis
-* Data Visualization
-* Key Insights
-
----
-
-## 📊 Visualizations
-
-* Histogram
-* Box Plot
-* Scatter Plot
-* Bar Chart
-* Correlation Heatmap
----
-
-## 📌 Results
-
-The analysis helps in understanding:
-
-* Data distribution
-* Relationships between variables
-* Important trends and patterns
-* Factors influencing the dataset
-
----
-
+Dataset Features Customer Age Gender Product Category Purchase Amount City Payment Method
